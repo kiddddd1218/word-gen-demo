@@ -1,0 +1,73 @@
+{
+  "pages": 22,
+  "tables": 9,
+  "charts": 1,
+  "chapters": [
+    {
+      "title": "投标函与评审摘要",
+      "page": 3
+    },
+    {
+      "title": "商务报价与预算复核（分项报价表、人民币含税小计与分项条形图）",
+      "page": 5
+    },
+    {
+      "title": "双库清点、实物交接与保管",
+      "page": 8
+    },
+    {
+      "title": "扫描、图像和编目技术路线",
+      "page": 10
+    },
+    {
+      "title": "独立质检、抽样与缺陷复验",
+      "page": 12
+    },
+    {
+      "title": "90日计划、岗位分工与里程碑",
+      "page": 14
+    },
+    {
+      "title": "交付配置、培训、终验与质保",
+      "page": 17
+    },
+    {
+      "title": "风险处置与未决事项",
+      "page": 19
+    },
+    {
+      "title": "横向附录：完整R01–R24逐条响应矩阵",
+      "page": 21
+    }
+  ],
+  "checks": [
+    {
+      "label": "Length falls within the requested 16–24 pages.",
+      "passed": true
+    },
+    {
+      "label": "Printed contents page matches every chapter start.",
+      "passed": true
+    },
+    {
+      "label": "The editable chart pairs each of the eight line IDs with its recomputed amount.",
+      "passed": true
+    },
+    {
+      "label": "The body includes the correct RMB 617,960 total and RMB 62,040 budget headroom.",
+      "passed": true
+    },
+    {
+      "label": "A single response table has separate rows for R01–R24.",
+      "passed": true
+    },
+    {
+      "label": "R11 includes the amended 8% sampling rule and R16 includes the 90-day term.",
+      "passed": true
+    },
+    {
+      "label": "The last section is landscape, after portrait chapters.",
+      "passed": true
+    }
+  ]
+}

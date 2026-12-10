@@ -1,0 +1,57 @@
+{
+  "pages": 12,
+  "tables": 7,
+  "charts": 1,
+  "chapters": [
+    {
+      "title": "执行摘要与决策要点",
+      "page": 3
+    },
+    {
+      "title": "评估设计、样本口径与解释边界",
+      "page": 4
+    },
+    {
+      "title": "四站结果与每工时增量（含原生分组柱形图）",
+      "page": 5
+    },
+    {
+      "title": "满意度与异常站点复核",
+      "page": 6
+    },
+    {
+      "title": "下月120小时排班和复测规则",
+      "page": 8
+    },
+    {
+      "title": "附录：可填写的复测记录表及填表示例",
+      "page": 10
+    }
+  ],
+  "checks": [
+    {
+      "label": "Length falls within the requested 8–13 pages.",
+      "passed": true
+    },
+    {
+      "label": "Printed contents page matches every chapter start.",
+      "passed": true
+    },
+    {
+      "label": "The chart workbook contains each station’s baseline and pilot counts.",
+      "passed": true
+    },
+    {
+      "label": "The body reports the 340-visit increase and pooled satisfaction rounded to 80.6% or 80.59%.",
+      "passed": true
+    },
+    {
+      "label": "One staffing table assigns exactly 120 integer hours with at least 20 per site.",
+      "passed": true
+    },
+    {
+      "label": "The follow-up form has editable, unfilled cells.",
+      "passed": true
+    }
+  ]
+}

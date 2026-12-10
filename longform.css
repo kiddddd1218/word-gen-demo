@@ -1,0 +1,20 @@
+.longform h1{font-size:clamp(46px,5.5vw,78px);margin-top:32px}
+.lead,.brief-head>p,.back{color:var(--muted);font-size:14px}.lead{max-width:64ch;line-height:1.7}
+.briefs{margin-top:27px;display:flex;flex-wrap:wrap;gap:16px;border-bottom:1px solid var(--line)}
+.briefs a,.briefs a:first-child{display:inline-flex;padding:8px 2px;font-weight:650;border-bottom:2px solid transparent}
+.briefs [aria-current=page]{color:var(--green);border-color:var(--green)}
+.brief-head{margin:23px 0 14px}.brief-head h2{font-size:clamp(23px,3.2vw,39px);font-weight:650;margin-top:4px;margin-bottom:6px}
+#scenario{color:var(--green);font-size:12px;font-weight:650}.inputs{border-block:1px solid var(--line);padding:10px 0}
+.inputs summary,.book summary{cursor:pointer;color:var(--green);font-size:14px;font-weight:600}.inputs .prompt{margin:12px 0;white-space:pre-wrap}
+.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-block:22px 38px;align-items:start}
+.book{padding:17px;background:#fff;border:1px solid var(--line);border-radius:10px;min-width:0}
+.book h3{font-size:20px;margin:0}.book-meta,.book-note{color:var(--muted);font-size:13px;margin-top:5px}.book-note{line-height:1.55;min-height:2.9em}
+.book-pages{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:13px 0 8px}
+.book-pages button,.book-pages select{font:inherit;font-size:13px;padding:5px 7px;border:1px solid var(--line);border-radius:5px;background:var(--bg);max-width:100%}
+.book-pages button:disabled{opacity:.4}.book-pages select{flex:1;min-width:0}.book-page{font-size:12px;font-variant-numeric:tabular-nums}
+.sheet{display:flex;align-items:center;justify-content:center;background:#e9ede6;border-radius:5px;padding:12px;min-height:190px}
+.sheet img{display:block;width:100%;height:auto;box-shadow:0 1px 7px #29372a30}
+.book-links{display:flex;align-items:center;flex-wrap:wrap;gap:7px 14px;padding:14px 0 5px;font-size:13px}
+.book-links a:first-child{background:var(--green);color:white;border-radius:5px;padding:6px 10px}.book-links a{color:var(--green);font-weight:650}
+.book details{margin-top:10px;border-top:1px solid var(--line);padding-top:9px}.book details p{margin-top:6px;font-size:13px}
+@media(max-width:680px){.books{grid-template-columns:1fr}.briefs{gap:10px}.briefs a{font-size:12px}.longform h1{margin-top:25px}.book{padding:12px}.book-note{min-height:0}}

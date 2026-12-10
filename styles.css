@@ -29,3 +29,4 @@ header{border-bottom:1px solid var(--line)}.top,footer .shell{display:flex;align
 .teacher-answer pre{margin:0;padding:12px;background:#f6f7f2;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.65}
 .sr-only{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
 @media(max-width:680px){.studies{margin-top:16px}.studies a:first-child{display:inline-flex}}
+.longform-link{display:inline-block;margin-top:14px;color:var(--green);font-size:15px;font-weight:700;text-decoration:underline;text-underline-offset:4px}

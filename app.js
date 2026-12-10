@@ -27,6 +27,11 @@ function configureTeacherView(){
   document.title = "Wordbench · Teacher outputs";
   $("#headline").innerHTML = "The teachers’<br><em>Word documents.</em>";
   $(".hero-copy p").textContent = "Compare DeepSeek and Kimi on the same held-out prompts. Open each Word file or expand the teacher’s answer to see the text, table or edits it supplied.";
+  const longform = document.createElement("a");
+  longform.href = "longform.html";
+  longform.className = "longform-link";
+  longform.textContent = "Open the long-form bids and reports →";
+  $(".hero-copy").append(longform);
   $(".measurement").textContent = "Recorded API outputs";
   $("#explorer-title").textContent = "Teacher case explorer";
   $(".method-content p").textContent = "Both teachers received the same section-writing or editing request for each case. The shared generator turned their answers into Word files. The Teachers tab includes every held-out case, including failed checks.";
