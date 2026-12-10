@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f8f4"><meta name="description" content="Compare the original Qwen Word generator and a fine-tuned LoRA adapter across 18 held-out document tasks. Explore actual Word files, reference material, and per-case checks.">
+<title>Wordbench · Fine-tune comparison</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="styles.css"><script defer src="app.js"></script>
+</head><body>
+<a class="skip" href="#explorer">Skip to case explorer</a>
+<header><div class="shell top"><a class="brand" href="./"><img src="assets/mark.svg" width="33" height="33" alt="">Wordbench</a>
+<nav aria-label="Main navigation"><a href="#explorer">Case explorer</a><a href="#method">Method</a><a class="repo" href="https://github.com/kiddddd1218/word-gen-demo">GitHub <span aria-hidden="true">↗</span></a></nav></div></header>
+<main class="shell">
+<section class="hero" aria-labelledby="headline"><div class="hero-copy"><div class="eyebrow"><i class="rule"></i> MODEL EVALUATION</div>
+<h1 id="headline">Word generation,<br><em>before &amp; after.</em></h1><p>Explore how fine-tuning Qwen changed its Word documents. Open an actual output, inspect its source, and see where the adapter gained or lost a pass.</p></div>
+<div class="summary"><div class="summary-head"><h2>Document pass rate</h2><span class="measurement">INT4 · CPU replay</span></div>
+<div id="chart" aria-live="polite"></div><div class="chart-foot" id="paired">18 held-out requests</div></div></section>
+<section id="explorer" class="explorer" aria-labelledby="explorer-title"><div class="section-head"><div class="eyebrow"><i class="rule"></i> DOCUMENT LIBRARY</div><h2 id="explorer-title">Case explorer</h2></div>
+<div class="workspace"><aside class="case-nav" aria-label="Case selection"><label class="search"><span class="ico" data-icon="search"></span><input id="search" type="search" placeholder="Find a case…" aria-label="Search cases"></label>
+<label class="filter"><span>Outcome</span><select id="outcome"><option value="">All outcomes</option><option value="gained">Gained a pass</option><option value="lost">Lost a pass</option><option value="same">Same result</option></select></label>
+<div id="list"></div></aside><article id="detail" aria-label="Selected case" aria-live="polite"><p>Loading measured outputs…</p></article></div></section>
+<section id="method" class="method"><div><div class="eyebrow"><i class="rule"></i> EXPERIMENT</div><h2>How to read the results</h2></div><div class="method-content"><p>Both models received the same Chinese prompts and source files. These paired outputs use greedy decoding on CPU with the released INT4 weights. The two fictional test projects were held out from training.</p>
+<p>A case passes only when every applicable check succeeds. Drafts are checked against independently calculated table values. Edits are checked against a target Word file, including preserved content, formatting and revision scope.</p>
+<dl id="facts"></dl><p class="fineprint">Teacher-forced loss measures how well the model predicts a supplied answer token by token. Document pass rate measures independently generated files. These are local evaluation results.</p></div></section>
+</main><footer><div class="shell"><span class="footer-brand">Wordbench</span><a href="#headline">Back to top ↑</a></div></footer>
+<dialog id="zoom" aria-labelledby="zoom-title"><div class="dialog-bar"><strong id="zoom-title"></strong><button id="close" aria-label="Close preview">Close <span aria-hidden="true">×</span></button></div><div class="zoom-body"><img id="zoom-image" alt=""></div></dialog>
+<noscript>Enable JavaScript for the interactive comparison, or browse the downloadable files in the <a href="https://github.com/kiddddd1218/word-gen-demo/tree/main/cases">case directory</a>.</noscript>
+</body></html>
