@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long cases · Wordbench</title><meta name="description" content="Both models drafted the same tender from a supplied outline. The original exported on its first attempt. The adapter’s pricing was consistent, but its appendix needed a structural repair.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="longform.css"><link rel="stylesheet" href="adapter.css"><script defer src="adapter.js"></script></head>
+<body><a class="skip" href="#tender">Skip to documents</a>
+<header><div class="shell top"><a class="brand" href="./"><img src="assets/mark.svg" width="33" height="33" alt="">Wordbench</a>
+<a class="back" href="https://github.com/kiddddd1218/word-gen-demo">GitHub ↗</a></div></header>
+<main class="shell longform"><nav class="studies" aria-label="Comparisons"><a href="./">Original benchmark</a><a href="long-cases.html" aria-current="page">Long cases</a><a href="short-cases.html">Short cases</a><a href="./?view=teachers">Teachers</a></nav>
+<h1>Long <em>cases.</em></h1><p class="lead">Both models drafted the same tender from a supplied outline. The original exported on its first attempt. The adapter’s pricing was consistent, but its appendix needed a structural repair.</p><section id="tender" class="case-section" aria-labelledby="tender-title">
+<div class="brief-head"><h2 id="tender-title">Touring exhibition maintenance tender</h2><p lang="zh-CN">荻桥市社区展陈中心巡展设备维护项目</p><p>Four chapters cover the bid commitment, itemized prices, amended delivery terms and an eight-clause compliance matrix.</p></div>
+<details class="inputs"><summary>Brief and model prompts</summary><p class="prompt" lang="zh-CN">请为虚构的“荻桥市社区展陈中心巡展设备维护项目”撰写一份完整的四章技术商务投标响应册。编制单位为青港工艺组，日期为2026年11月11日。读者是模拟评审委员会。第一章是投标摘要和书面承诺；第二章是报价及含税金额复核，含三行报价表和一张可编辑的分项金额柱形图；第三章是工期及交付验收；第四章是逐条合规附录，使用横向页面。不要虚构签章、客户或证书。
+原采购简章：含税总预算为43000元，计划工期60天。采购清单：L01 密封件更换，28套，每套460元；L02 灯轨复位，42组，每组315元；L03 箱体复检，36台，每台240元。费用全部含税，按上述数量与单价报价。澄清函：工期修正为48个日历日，自书面开工令起算；分批验收时逐批按10%向上取整，原5%比例作废。未给出各批台数，不能预填具体抽样数。
+正式条款：M01须使用采购人给定的数量和含税单价；M02执行澄清后的工期；M03逐批独立抽样并向上取整；M04发现裂纹须隔离该台、复检后登记；M05每批提供更换记录与接收签字栏；M06交付两套离线记录；M07培训两场；M08质保六个月自终验通过日起算。矩阵逐条列出M01至M08，列示执行口径、责任岗位、交付证据。</p>
+<a class="source" href="adapter-cases/tender/brief.txt">Brief (.txt)</a>
+<a class="source" href="adapter-cases/tender/prompts.json">Exact prompts (.json)</a><a class="source" href="adapter-cases/tender/outline.json">Supplied outline</a></details>
+<div class="books"><article class="book" data-document="adapter-cases/tender/baseline"><h3>Original Qwen</h3>
+<p class="status ok">First-attempt Word file</p><p class="book-note">The opening quotes the ¥43,000 ceiling. The table and chart give the correct ¥34,750 total and the table shows ¥8,250 remaining.</p>
+<div class="book-links"><a href="adapter-cases/tender/baseline/document.docx" download="tender-baseline.docx">Download Word ↓</a>
+<a href="adapter-cases/tender/baseline/document.pdf">Full PDF ↗</a></div><label class="book-pages">Preview <select aria-label="Preview page for Original Qwen"><option value="1">Page 1 of 7</option><option value="2">Page 2 of 7</option><option value="3">Page 3 of 7</option><option value="4" selected>Page 4 of 7</option><option value="5">Page 5 of 7</option><option value="6">Page 6 of 7</option><option value="7">Page 7 of 7</option></select></label>
+<a class="sheet" href="adapter-cases/tender/baseline/document.pdf#page=4"><img loading="lazy" src="adapter-cases/tender/baseline/page-4.webp"
+alt="Original Qwen, Touring exhibition maintenance tender, page 4 of 7"></a>
+<div class="evidence"><a href="adapter-cases/tender/baseline/original-answers.json">Original model output</a>
+<a href="adapter-cases/tender/baseline/checks.json">Recorded checks</a></div></article><article class="book" data-document="adapter-cases/tender/tuned-repaired"><h3>Fine-tuned Qwen</h3>
+<p class="status bad">First export failed · repaired preview</p><p class="book-note">The prose and table agree on ¥34,750. Two stray strings in the appendix stopped the first export. The review copy removes those strings and restores the empty chart field.</p>
+<div class="book-links"><a href="adapter-cases/tender/tuned-repaired/document.docx" download="tender-tuned-repaired.docx">Download repaired Word ↓</a>
+<a href="adapter-cases/tender/tuned-repaired/document.pdf">Full PDF ↗</a></div><label class="book-pages">Preview <select aria-label="Preview page for Fine-tuned Qwen"><option value="1">Page 1 of 6</option><option value="2">Page 2 of 6</option><option value="3">Page 3 of 6</option><option value="4" selected>Page 4 of 6</option><option value="5">Page 5 of 6</option><option value="6">Page 6 of 6</option></select></label>
+<a class="sheet" href="adapter-cases/tender/tuned-repaired/document.pdf#page=4"><img loading="lazy" src="adapter-cases/tender/tuned-repaired/page-4.webp"
+alt="Fine-tuned Qwen, Touring exhibition maintenance tender, page 4 of 6"></a>
+<div class="evidence"><a href="adapter-cases/tender/tuned-repaired/original-answers.json">Original model output</a>
+<a href="adapter-cases/tender/tuned-repaired/checks.json">Recorded checks</a></div></article></div></section>
+<p class="run-note">Local INT4 GPU comparison of Qwen3.8-27B and its rank-16 adapter. The adapter trained on 17 stages from two other projects. Both models used identical prompts and sampling settings.</p>
+</main><footer><div class="shell"><span class="footer-brand">Wordbench</span><a href="#top">Back to top ↑</a></div></footer></body></html>

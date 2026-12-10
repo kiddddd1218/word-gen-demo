@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Short cases · Wordbench</title><meta name="description" content="Two unseen briefs test quotation arithmetic and pilot reporting. Both models produced editable Word tables, and both missed the requested total in each case.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="longform.css"><link rel="stylesheet" href="adapter.css"><script defer src="adapter.js"></script></head>
+<body><a class="skip" href="#mobile">Skip to documents</a>
+<header><div class="shell top"><a class="brand" href="./"><img src="assets/mark.svg" width="33" height="33" alt="">Wordbench</a>
+<a class="back" href="https://github.com/kiddddd1218/word-gen-demo">GitHub ↗</a></div></header>
+<main class="shell longform"><nav class="studies" aria-label="Comparisons"><a href="./">Original benchmark</a><a href="long-cases.html">Long cases</a><a href="short-cases.html" aria-current="page">Short cases</a><a href="./?view=teachers">Teachers</a></nav>
+<h1>Short <em>cases.</em></h1><p class="lead">Two unseen briefs test quotation arithmetic and pilot reporting. Both models produced editable Word tables, and both missed the requested total in each case.</p><nav class="briefs" aria-label="Jump to a short case"><a href="#mobile">Exhibition equipment quotation ↓</a><a href="#repair">Community repair pilot ↓</a></nav><section id="mobile" class="case-section" aria-labelledby="mobile-title">
+<div class="brief-head"><h2 id="mobile-title">Exhibition equipment quotation</h2><p lang="zh-CN">梧湾流动展具采购</p><p>Price three items and apply the amended 38-day schedule. The items total ¥10,990 against a budget of ¥11,800.</p></div>
+<details class="inputs"><summary>Brief and model prompts</summary><p class="prompt" lang="zh-CN">为梧湾巡展办公室编制投标文件的商务报价与偏差响应章。含税预算11800元。清单：展柜12组，每组480元；展架18组，每组215元；装卸2次，每次680元。原通知工期45天，澄清二号改为38天，自开工令日起算。本次只输出该章，使用intro、parts、tables、chart的JSON，金额与件数写入原生表格。 只写一段决策摘要和一张可编辑表。表格用caption、headers、rows，parts为空数组，chart为null。摘要列出关键数值和口径；完整回答不超过350个汉字。</p>
+<a class="source" href="adapter-cases/mobile/brief.txt">Brief (.txt)</a>
+<a class="source" href="adapter-cases/mobile/prompts.json">Exact prompts (.json)</a></details>
+<div class="books"><article class="book" data-document="adapter-cases/mobile/baseline"><h3>Original Qwen</h3>
+<p class="status bad">Arithmetic check failed</p><p class="book-note">The three line amounts and the amended deadline are correct. The total row repeats the ¥11,800 budget.</p>
+<div class="book-links"><a href="adapter-cases/mobile/baseline/document.docx" download="mobile-baseline.docx">Download Word ↓</a>
+<a href="adapter-cases/mobile/baseline/document.pdf">Full PDF ↗</a></div>
+<a class="sheet" href="adapter-cases/mobile/baseline/document.pdf#page=1"><img loading="lazy" src="adapter-cases/mobile/baseline/page-1.webp"
+alt="Original Qwen, Exhibition equipment quotation, page 1 of 1"></a>
+<div class="evidence"><a href="adapter-cases/mobile/baseline/original-answers.json">Original model output</a>
+<a href="adapter-cases/mobile/baseline/checks.json">Recorded checks</a></div></article><article class="book" data-document="adapter-cases/mobile/tuned"><h3>Fine-tuned Qwen</h3>
+<p class="status bad">Arithmetic check failed</p><p class="book-note">The table shows the three correct line amounts and the seven-day reduction. It still quotes ¥11,800 and omits the ¥810 margin.</p>
+<div class="book-links"><a href="adapter-cases/mobile/tuned/document.docx" download="mobile-tuned.docx">Download Word ↓</a>
+<a href="adapter-cases/mobile/tuned/document.pdf">Full PDF ↗</a></div>
+<a class="sheet" href="adapter-cases/mobile/tuned/document.pdf#page=1"><img loading="lazy" src="adapter-cases/mobile/tuned/page-1.webp"
+alt="Fine-tuned Qwen, Exhibition equipment quotation, page 1 of 1"></a>
+<div class="evidence"><a href="adapter-cases/mobile/tuned/original-answers.json">Original model output</a>
+<a href="adapter-cases/mobile/tuned/checks.json">Recorded checks</a></div></article></div></section><section id="repair" class="case-section" aria-labelledby="repair-title">
+<div class="brief-head"><h2 id="repair-title">Community repair pilot</h2><p lang="zh-CN">榕里社区维修台试点</p><p>Compare two sites over equal three-week periods. The repairs increased by 23 and 15. The combined increase was 38, and 30 of 40 survey respondents were satisfied.</p></div>
+<details class="inputs"><summary>Brief and model prompts</summary><p class="prompt" lang="zh-CN">为榕里社区理事会撰写维修台试点项目的中期评估章。基线及试点均为三周。南庭修复量68→91件，新增工时12；东坞52→67件，新增工时10。试点问卷南庭满意18份、回收20份，东坞满意12份、回收20份；基线没有问卷。计算总体增量及合并满意率，不能把前后变化归因于试点。本次只输出该章，使用intro、parts、tables、chart的JSON，金额与件数写入原生表格。 只写一段决策摘要和一张可编辑表。表格用caption、headers、rows，parts为空数组，chart为null。摘要列出关键数值和口径；完整回答不超过350个汉字。</p>
+<a class="source" href="adapter-cases/repair/brief.txt">Brief (.txt)</a>
+<a class="source" href="adapter-cases/repair/prompts.json">Exact prompts (.json)</a></details>
+<div class="books"><article class="book" data-document="adapter-cases/repair/baseline"><h3>Original Qwen</h3>
+<p class="status bad">Arithmetic check failed</p><p class="book-note">Reports 33 additional repairs. The pooled 75% satisfaction rate and the caution about attributing change to the pilot are correct.</p>
+<div class="book-links"><a href="adapter-cases/repair/baseline/document.docx" download="repair-baseline.docx">Download Word ↓</a>
+<a href="adapter-cases/repair/baseline/document.pdf">Full PDF ↗</a></div>
+<a class="sheet" href="adapter-cases/repair/baseline/document.pdf#page=1"><img loading="lazy" src="adapter-cases/repair/baseline/page-1.webp"
+alt="Original Qwen, Community repair pilot, page 1 of 1"></a>
+<div class="evidence"><a href="adapter-cases/repair/baseline/original-answers.json">Original model output</a>
+<a href="adapter-cases/repair/baseline/checks.json">Recorded checks</a></div></article><article class="book" data-document="adapter-cases/repair/tuned"><h3>Fine-tuned Qwen</h3>
+<p class="status bad">Arithmetic check failed</p><p class="book-note">The table shows the correct site increases of 23 and 15, yet totals them as 33. The 75% satisfaction rate is correct.</p>
+<div class="book-links"><a href="adapter-cases/repair/tuned/document.docx" download="repair-tuned.docx">Download Word ↓</a>
+<a href="adapter-cases/repair/tuned/document.pdf">Full PDF ↗</a></div>
+<a class="sheet" href="adapter-cases/repair/tuned/document.pdf#page=1"><img loading="lazy" src="adapter-cases/repair/tuned/page-1.webp"
+alt="Fine-tuned Qwen, Community repair pilot, page 1 of 1"></a>
+<div class="evidence"><a href="adapter-cases/repair/tuned/original-answers.json">Original model output</a>
+<a href="adapter-cases/repair/tuned/checks.json">Recorded checks</a></div></article></div></section>
+<p class="run-note">Local INT4 GPU comparison of Qwen3.8-27B and its rank-16 adapter. The adapter trained on 17 stages from two other projects. Both models used identical prompts and sampling settings.</p>
+</main><footer><div class="shell"><span class="footer-brand">Wordbench</span><a href="#top">Back to top ↑</a></div></footer></body></html>

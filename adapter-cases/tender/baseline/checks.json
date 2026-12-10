@@ -1,0 +1,29 @@
+{
+  "chapter1": {
+    "stop": true,
+    "model": "word-gen"
+  },
+  "chapter2": {
+    "stop": true,
+    "model": "word-gen"
+  },
+  "chapter3": {
+    "stop": true,
+    "model": "word-gen"
+  },
+  "chapter4": {
+    "stop": true,
+    "model": "word-gen"
+  },
+  "checks": {
+    "toc": true,
+    "budget": true,
+    "amendment": true,
+    "matrix": true,
+    "landscape": true,
+    "chart": true
+  },
+  "pages": 7,
+  "tables": 3,
+  "chart_workbooks": 1
+}

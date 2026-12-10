@@ -2,6 +2,8 @@
 
 [Open the fine-tune demo](https://kiddddd1218.github.io/word-gen-demo/)
 
+The [Long cases](https://kiddddd1218.github.io/word-gen-demo/long-cases.html) and [Short cases](https://kiddddd1218.github.io/word-gen-demo/short-cases.html) tabs compare the original INT4 model with a second adapter trained on 17 long-form teacher stages. They include the four-chapter tender, an equipment quotation and a repair pilot report. The tuned tender failed its first Word export. Its downloadable file is a repaired preview, and the original appendix response is available beside it.
+
 The [Teachers tab](https://kiddddd1218.github.io/word-gen-demo/?view=teachers) shows the recorded DeepSeek Flash and Kimi K3.1 Pro answers on all 18 held-out cases. Each preview includes the downloadable Word file, the PDF and the teacher’s structured answer. Both teachers used the same renderer and editor as the student. DeepSeek passed all applicable checks on 15 cases and Kimi on 14.
 
 Explore 18 Chinese Word generation and editing requests from two fictional projects held out from training. Each case contains the original prompt, any reference files, downloadable baseline and fine-tuned Word documents, PDF previews and individual checks. Cases can be linked directly, for example [the payment approval case](https://kiddddd1218.github.io/word-gen-demo/?case=q024).

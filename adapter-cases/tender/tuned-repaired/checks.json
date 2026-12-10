@@ -1,0 +1,51 @@
+{
+  "first_attempt": {
+    "chapter1": {
+      "stop": true,
+      "model": "word-gen-tuned"
+    },
+    "chapter2": {
+      "stop": true,
+      "model": "word-gen-tuned"
+    },
+    "chapter3": {
+      "stop": true,
+      "model": "word-gen-tuned"
+    },
+    "chapter4": {
+      "stop": true,
+      "model": "word-gen-tuned"
+    },
+    "checks": {},
+    "render_error": "string indices must be integers"
+  },
+  "repaired_preview": {
+    "chapter1": {
+      "stop": true,
+      "model": "word-gen-tuned"
+    },
+    "chapter2": {
+      "stop": true,
+      "model": "word-gen-tuned"
+    },
+    "chapter3": {
+      "stop": true,
+      "model": "word-gen-tuned"
+    },
+    "chapter4": {
+      "stop": true,
+      "model": "word-gen-tuned"
+    },
+    "checks": {
+      "toc": true,
+      "budget": true,
+      "amendment": true,
+      "matrix": true,
+      "landscape": true,
+      "chart": true
+    },
+    "pages": 6,
+    "tables": 3,
+    "chart_workbooks": 1
+  }
+}

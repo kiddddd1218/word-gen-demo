@@ -1,0 +1,11 @@
+.longform .lead {max-width:78ch}
+.case-section {scroll-margin-top:1rem}
+.case-section + .case-section {border-top:1px solid var(--line);padding-top:8px}
+.brief-head > p {max-width:85ch;line-height:1.65}
+.brief-head > p[lang] {margin:0 0 7px}
+.book .status {font-weight:650;font-size:13px;margin-top:5px}
+.book .book-note {min-height:3.2em;margin-top:8px}
+.book-links {padding:8px 0 12px}
+.evidence {display:flex;gap:7px 18px;flex-wrap:wrap;color:var(--green);font-size:13px;padding-top:12px}
+.run-note {max-width:88ch;font-size:13px;color:var(--muted);margin:24px 0 40px}
+@media(max-width:680px){.briefs a:first-child{display:inline-flex}.book .book-note{min-height:0}}
