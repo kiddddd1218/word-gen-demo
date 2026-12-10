@@ -15,3 +15,17 @@ header{border-bottom:1px solid var(--line)}.top,footer .shell{display:flex;align
 @media(max-width:850px){.hero{gap:25px}.workspace{grid-template-columns:205px minmax(0,1fr)}.measurement{font-size:10px}.bar{gap:2px}.card-head{align-items:flex-start;gap:3px;flex-wrap:wrap}.card-preview{height:180px}.badge{font-size:10px}.tabstrip{gap:12px}}
 @media(max-width:680px){.top{min-height:58px}nav{gap:14px}nav .repo{border:0;padding:0}nav a:first-child{display:none}.hero{grid-template-columns:1fr;padding-block:31px;gap:20px}.hero-copy p{font-size:14px}.summary{padding:16px 18px}.chart-row{margin-top:11px}.chart-foot{margin-top:12px}.workspace{display:block}.case-nav{border:0;border-bottom:1px solid var(--line)}#list{max-height:120px}.filter{margin:7px 2px}.group-title{margin:7px}.section-head{padding-top:25px}.method{grid-template-columns:1fr;gap:15px;padding:35px 0}.card-preview{height:clamp(135px,32vw,200px);padding:8px 5px 0}.card-head,.card-foot{padding:8px}.model-grid{gap:8px}.case-heading{flex-wrap:wrap}.tabstrip{gap:10px}.tab{font-size:12px}.chart-foot{font-size:11px}}
 @media(max-width:390px){.shell{padding-inline:12px}.brand{font-size:20px}.card-head,.card-foot{font-size:11px}.summary-head h2{font-size:17px}}
+.studies{display:flex;width:fit-content;gap:4px;margin-top:21px;padding:4px;border:1px solid var(--line);border-radius:8px;background:#eef1ea}
+.studies a{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:5px 16px;border-radius:5px;font-weight:650}
+.studies a[aria-current=page]{background:var(--green);color:white}
+.bar.deepseek i.on,.deepseek .dot{background:var(--green)}
+.bar.kimi i.on,.model-key.kimi,.kimi .dot{background:#b36441}
+.doc-card.kimi .card-preview{background:#ece6de}
+.bothPassed .dot{background:#367752}.bothFailed .dot{background:#9c4932}
+.badge.bothPassed,.badge.deepseek{background:var(--mint);color:#23563a}
+.badge.bothFailed,.badge.kimi{background:var(--sand);color:#88421f}
+.teacher-answer{border-top:1px solid var(--line);font-size:12px}
+.teacher-answer summary{padding:10px 12px;font-weight:650;cursor:pointer;color:var(--green)}
+.teacher-answer pre{margin:0;padding:12px;background:#f6f7f2;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.65}
+.sr-only{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+@media(max-width:680px){.studies{margin-top:16px}.studies a:first-child{display:inline-flex}}
